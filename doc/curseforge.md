@@ -1,6 +1,6 @@
 # Debug Stick UI
 
-This add-on is UI a variant of the port of the infamous Debug Stick item
+This add-on is a UI variant of the port of the infamous Debug Stick item
 that was exclusive to Minecraft: Java Edition.
 
 [**Skip to the download page**][curseforge-dl]
@@ -32,8 +32,8 @@ We've matched our add-on version numbers with Minecraft Bedrock since 26.0.
   version. Only used for the add-on's internal changes. e.g., `26.20.1`, 1 is
   the patch number.
 
-Have a version from *1.20&ndash;1.21.32*? Check out our [old releases][dload]
-and find your Minecraft version.
+Have a version from *1.20&ndash;1.21.32*? Check out our
+[old releases][curseforge-dl] and find your Minecraft version.
 
 This new system makes it easier to find the correct version.
 

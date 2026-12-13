@@ -5,7 +5,7 @@
 
 # Debug Stick UI
 
-This add-on is UI a variant of the port of the infamous Debug Stick item
+This add-on is a UI variant of the port of the infamous Debug Stick item
 that was exclusive to Minecraft: Java Edition.
 
 [**MCPEDL**][mcpedl] &middot; [**CurseForge**][curseforge]

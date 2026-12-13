@@ -20,6 +20,7 @@ This add-on is an official fork of the Debug Stick port to Bedrock Edition.
 
 ![overview][img-overview]
 
+
 ## 🎁 How To Get It?
 
 1. [Download the add-on][releases] for your Minecraft version.
@@ -28,6 +29,7 @@ This add-on is an official fork of the Debug Stick port to Bedrock Edition.
 4. Open your world!
 5. Type `/give @s vyt:debug_stick_ui`, or find it in the Creative menu.
 6. That's it!
+
 
 ## 📎 Version Naming
 
@@ -41,6 +43,7 @@ We've matched our add-on version numbers with Minecraft Bedrock since 26.0.
 This new version system makes it easier to find the correct version.
 
 *We don't strictly follow [SemVer](https://semver.org).*
+
 
 ## 📜 License
 

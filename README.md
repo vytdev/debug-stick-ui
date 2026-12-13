@@ -35,12 +35,16 @@ This add-on is an official fork of the Debug Stick port to Bedrock Edition.
 
 We've matched our add-on version numbers with Minecraft Bedrock since 26.0.
 
-- **1st &amp; 2nd number**: The Minecraft version the add-on works with. If
-  your game is older, it might not work.
-- **3rd number**: The add-on's patch number. It doesn't have to match your
-  Minecraft version &mdash; only the first two numbers matter.
+- `AA.B0.CC`: **AA.B0** your Minecraft version, e.g., `26.60`.
+  If you have MC 26.66, then go for the add-on `26.60`.
+- `AA.B0.CC`: **CC** is the patch number. Doesn't have to match your Minecraft
+  version. Only used for the add-on's internal changes. e.g., `26.20.1`, 1 is
+  the patch number.
 
-This new version system makes it easier to find the correct version.
+Have a version from *1.20&ndash;1.21.32*? Check out our [old releases][dload]
+and find your Minecraft version.
+
+This new system makes it easier to find the correct version.
 
 *We don't strictly follow [SemVer](https://semver.org).*
 
